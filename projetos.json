@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-11-30T10:29:23+00:00",
+  "gerado": "2026-12-23T16:35:09+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -24,19 +24,13 @@
       "pasta": "9ano",
       "ficheiros": [
         {
-          "nome": "O_Comboio_Vermelho_1918-1921.html",
-          "caminho": "9ano/O_Comboio_Vermelho_1918-1921.html",
-          "tamanho": 973333
-        },
-        {
           "nome": "Reporter_Seculo_XX_9ano_TemaI.html",
           "caminho": "9ano/Reporter_Seculo_XX_9ano_TemaI.html",
           "tamanho": 2090384
         }
       ],
-      "principal": "9ano/O_Comboio_Vermelho_1918-1921.html",
+      "principal": "9ano/Reporter_Seculo_XX_9ano_TemaI.html",
       "paginas": [
-        "9ano/O_Comboio_Vermelho_1918-1921.html",
         "9ano/Reporter_Seculo_XX_9ano_TemaI.html"
       ]
     },
