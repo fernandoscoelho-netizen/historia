@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-23T16:35:09+00:00",
+  "gerado": "2026-12-23T17:16:02+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -42,12 +42,13 @@
         {
           "nome": "O_Comboio_Vermelho_1918-1921.html",
           "caminho": "9ano_2/O_Comboio_Vermelho_1918-1921.html",
-          "tamanho": 973333
+          "tamanho": 1252345
         }
       ],
       "principal": "9ano_2/O_Comboio_Vermelho_1918-1921.html",
       "paginas": [
-        "9ano_2/O_Comboio_Vermelho_1918-1921.html"
+        "9ano_2/O_Comboio_Vermelho_1918-1921.html",
+        "9ano_2/versao_anterior/O_Comboio_Vermelho_1918-1921.html"
       ]
     },
     {
