@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-24T21:28:49+00:00",
+  "gerado": "2026-12-24T22:48:03+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -178,6 +178,22 @@
       "principal": "caminhos_nilo/pelos-caminhos-do-nilo-3d.html",
       "paginas": [
         "caminhos_nilo/pelos-caminhos-do-nilo-3d.html"
+      ]
+    },
+    {
+      "pasta": "cidade_romana",
+      "titulo": "Roma, uma cidade viva",
+      "descricao": "Passeio em 3D por Roma, por volta de 135 d.C.: Fórum, Senado, mercados, casa rica e prédio pobre, termas, Coliseu, Circo Máximo, porto e palácio. Tem 83 locais e 63 personagens com etiquetas, uma pirâmide da sociedade, conceitos, percursos guiados, quiz e lista de fontes. Funciona sem Internet, no computador e no telemóvel.",
+      "ficheiros": [
+        {
+          "nome": "cidade-romana.html",
+          "caminho": "cidade_romana/cidade-romana.html",
+          "tamanho": 17842427
+        }
+      ],
+      "principal": "cidade_romana/cidade-romana.html",
+      "paginas": [
+        "cidade_romana/cidade-romana.html"
       ]
     },
     {
