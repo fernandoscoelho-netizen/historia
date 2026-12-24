@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-23T17:16:02+00:00",
+  "gerado": "2026-12-24T20:20:15+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -109,17 +109,18 @@
     {
       "pasta": "BD_9",
       "titulo": "BD que ganha vida",
-      "descricao": "A BD do Tema I em 3D, com vinhetas animadas e desafios. Funciona sem Internet.",
+      "descricao": "O Tema I como um filme em 3D: vê, explora e responde aos desafios. Funciona sem Internet.",
       "ficheiros": [
         {
           "nome": "BD_que_ganha_vida_Tema_I.html",
           "caminho": "BD_9/BD_que_ganha_vida_Tema_I.html",
-          "tamanho": 1198959
+          "tamanho": 16067257
         }
       ],
       "principal": "BD_9/BD_que_ganha_vida_Tema_I.html",
       "paginas": [
-        "BD_9/BD_que_ganha_vida_Tema_I.html"
+        "BD_9/BD_que_ganha_vida_Tema_I.html",
+        "BD_9/versao_anterior/BD_que_ganha_vida_Tema_I.html"
       ]
     },
     {
