@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-25T11:26:26+00:00",
+  "gerado": "2026-12-25T12:02:37+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -270,13 +270,13 @@
         {
           "nome": "index.html",
           "caminho": "pompeia/index.html",
-          "tamanho": 1384032,
+          "tamanho": 1386084,
           "principal": true
         },
         {
           "nome": "cidade.txt",
           "caminho": "pompeia/cidade.txt",
-          "tamanho": 21596048
+          "tamanho": 21596144
         }
       ],
       "principal": "pompeia/index.html",
