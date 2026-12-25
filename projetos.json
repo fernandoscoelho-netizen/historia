@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-25T12:02:37+00:00",
+  "gerado": "2026-12-25T12:04:47+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -188,7 +188,7 @@
         {
           "nome": "cidade-romana.html",
           "caminho": "cidade_romana/cidade-romana.html",
-          "tamanho": 17842427
+          "tamanho": 17873493
         }
       ],
       "principal": "cidade_romana/cidade-romana.html",
