@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-25T12:07:24+00:00",
+  "gerado": "2026-12-25T12:34:25+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -270,7 +270,7 @@
         {
           "nome": "index.html",
           "caminho": "pompeia/index.html",
-          "tamanho": 1386084,
+          "tamanho": 1401633,
           "principal": true
         },
         {
