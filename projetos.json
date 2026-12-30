@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-30T16:16:02+00:00",
+  "gerado": "2026-12-30T16:27:31+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -193,23 +193,6 @@
       "principal": "egito_antigo/Abrir_Egito_Antigo.html",
       "paginas": [
         "egito_antigo/Abrir_Egito_Antigo.html"
-      ]
-    },
-    {
-      "pasta": "golpe_quai_orsay",
-      "titulo": "O Golpe do Quai d'Orsay",
-      "descricao": "Paris, 9 de maio de 1950. Arsène Lupin roubou a Declaração Schuman e as doze estrelas. Vê Robert Schuman a ler a Declaração no filme de abertura em 3D, entra em quatro quadros, resolve 12 desafios e descobre como começou a União Europeia. Jogo em equipa para o Dia da Europa. Funciona sem Internet.",
-      "ficheiros": [
-        {
-          "nome": "index.html",
-          "caminho": "golpe_quai_orsay/index.html",
-          "tamanho": 9673631,
-          "principal": true
-        }
-      ],
-      "principal": "golpe_quai_orsay/index.html",
-      "paginas": [
-        "golpe_quai_orsay/index.html"
       ]
     },
     {
