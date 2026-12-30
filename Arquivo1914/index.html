@@ -1,9 +1,72 @@
-<!doctype html>
-<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#263d38"><title>Arquivo 1914 — O cofre da História</title><link rel="stylesheet" href="vendor/bootstrap.min.css"><link rel="stylesheet" href="estilo.css"></head>
-<body><a class="skip" href="#objects">Saltar para os objetos da sala</a>
-<header><a href="#" id="brand" aria-label="Arquivo 1914, início"><span class="seal">A</span><span>ARQUIVO <b>1914</b><small>O COFRE DA HISTÓRIA</small></span></a><img class="school" src="assets/escola.png" alt="Agrupamento de Escolas de São Pedro da Cova"><nav aria-label="Ferramentas"><button class="btn btn-outline-light" id="notebook">Caderno <span id="bookcount">0</span></button><button class="btn btn-outline-light" id="sound">Som: desligado</button><button class="btn btn-outline-light" id="help">Ajuda</button></nav></header>
-<main class="container-fluid px-lg-4"><section id="welcome" class="welcome"><div class="welcome-copy"><p class="eyebrow">HISTÓRIA · 9.º ANO · TEMA I</p><h1>O passado deixou pistas.<br><em>Tu vais ligá-las.</em></h1><p>Um arquivo, três salas e um cofre fechado. Investiga objetos, reconstrói acontecimentos e descobre como a Europa e a Rússia mudaram entre 1884 e 1922.</p><div class="tags"><span>10 missões</span><span>Sem cronómetro</span><span>Ao teu ritmo</span></div><label for="player">Como te chamas? <small>(facultativo, fica neste navegador)</small></label><input id="player" class="form-control" maxlength="32" placeholder="Investigador/a"><fieldset class="mt-3"><legend>Escolhe quem te acompanha</legend><div class="avatars"><button class="avatar active" data-avatar="0" aria-pressed="true">◉ Leonor <small>Investigadora de arquivo</small></button><button class="avatar" data-avatar="1" aria-pressed="false">◉ Tomás <small>Investigador de arquivo</small></button></div></fieldset><button id="start" class="btn btn-primary btn-lg mt-4">Entrar no arquivo →</button><p class="small mt-3">Funciona sem Internet · Som inicialmente desligado · Progresso guardado neste navegador quando disponível.</p><p class="small">A aventura é ficcional. Os conteúdos são históricos. O cenário é uma ilustração criada por IA, não uma reconstrução exata.</p></div><div class="welcome-art"><span class="art-label">ARQUIVO DE INVESTIGAÇÃO · 1884–1922</span><div class="cover-title">De um mundo<br>em disputa<br><i>a um mundo<br>em mudança.</i></div></div></section>
-<section id="game" hidden><div class="game-top"><div><p class="eyebrow" id="roomNumber"></p><h1 id="roomTitle"></h1></div><div class="session-score"><strong id="points">0</strong><span>/ 100 descobertas</span><small id="progressText"></small></div></div><div class="progress" role="progressbar" aria-label="Missões concluídas" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0"><div id="progressBar" class="progress-bar"></div></div><div class="play-layout"><div class="exploration"><div id="scene" tabindex="0" aria-label="Sala de arquivo. Usa as setas ou WASD para deslocar a personagem e E para investigar o objeto mais próximo."></div><p class="scene-caption"><span id="sceneLabel"></span> · Cenário ilustrativo; objetos e distâncias sem escala.</p><div class="move-controls" aria-label="Controlos de deslocação"><button class="btn btn-light" data-move="left" aria-label="Deslocar para a esquerda">←</button><button class="btn btn-light" data-move="up" aria-label="Deslocar para cima">↑</button><button class="btn btn-light" data-move="down" aria-label="Deslocar para baixo">↓</button><button class="btn btn-light" data-move="right" aria-label="Deslocar para a direita">→</button><button id="investigate" class="btn btn-primary">Investigar (E)</button></div><div id="objects" class="object-list" aria-label="Objetos da sala"></div><p class="small">Toca num objeto ou usa os botões para te aproximares. Também podes deslocar-te com as setas ou WASD.</p></div><aside class="mission-panel"><p class="eyebrow">O TEU DOSSIÊ</p><div id="missionList"></div><div class="next-box"><h2 id="activeTitle"></h2><p id="activeGoal"></p><p id="clueStatus"></p><button id="openMission" class="btn btn-primary w-100">Abrir mesa de investigação</button></div><button id="nextRoom" class="btn btn-primary w-100 mt-3" hidden>Avançar para a sala seguinte →</button><button id="vault" class="btn btn-primary w-100 mt-3" hidden>Abrir o cofre final →</button></aside></div></section>
-<section id="ending" class="ending" hidden></section><footer><span>Agrupamento de Escolas de São Pedro da Cova</span><span>Tema I · Hegemonia europeia e Revolução Soviética</span><button class="text-button" id="sources">Fontes e rigor histórico</button><button class="text-button" id="restart">Recomeçar</button></footer></main>
-<dialog id="dialog" aria-labelledby="dialogTitle"><div class="dialog-head"><p class="eyebrow" id="dialogKicker"></p><button class="btn close-btn" id="closeDialog" aria-label="Fechar janela">✕</button><h2 id="dialogTitle"></h2></div><div id="dialogBody"></div></dialog><div id="status" role="status" aria-live="polite" class="visually-hidden"></div><noscript>Ativa o JavaScript no navegador para jogar.</noscript>
-<script src="vendor/p5.min.js"></script><script src="vendor/bootstrap.bundle.min.js"></script><script src="conteudos.js"></script><script src="fontes.js"></script><script src="jogo.js"></script><script src="som.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<title>Arquivo 1914: o cofre da História</title>
+<meta name="claude:search" content="Jogo educativo em 3D, na primeira pessoa, sobre a Europa e o mundo entre 1884 e 1922, para o 9.º ano. O jogador vê um vídeo de introdução e entra num gabinete de Lisboa em 1890, numa trincheira da Flandres em 1918 e numa praça de Petrogrado em 1917, resolve dez missões e abre um cofre. Escape room de História, exploração imersiva, Primeira Guerra Mundial, Revolução Russa.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<main id="jogo">
+  <canvas id="tela" tabindex="0" aria-label="Cenário 3D. Usa W, A, S e D para andar, as setas para virar e E para usar o objeto à tua frente. A tecla O abre a lista de objetos por perto."></canvas>
+  <div id="vinheta"></div>
+
+  <div id="hud" hidden>
+    <section id="missao" aria-live="polite"><h2 id="mTitulo"></h2><p id="mObj"></p><div id="mBarra"><i></i></div></section>
+    <nav id="botoes" aria-label="Ferramentas">
+      <button id="bPista">Pista<kbd>H</kbd></button><button id="bCaderno">Caderno<kbd>B</kbd></button><button id="bPerto">Por perto<kbd>O</kbd></button><button id="bSom" aria-pressed="true">Som<kbd>M</kbd></button><button id="bMenu">Menu<kbd>P</kbd></button>
+    </nav>
+    <div id="mira"></div>
+    <button id="usar" hidden></button>
+    <div id="mao" hidden></div>
+    <div id="aviso" role="status"></div>
+    <button id="sairFoco" hidden>Afastar-me da mesa<kbd>Esc</kbd></button>
+    <div id="joy" hidden><i></i></div>
+    <button id="baixar" hidden>Baixar</button>
+    <div id="perigo" hidden>Baixa-te!<small>Tecla C</small></div>
+  </div>
+  <p id="legenda" aria-live="polite"></p>
+
+  <section id="fala" hidden aria-live="polite"><h3 id="fNome"></h3><p id="fTexto"></p><div id="fOp"></div></section>
+
+  <section id="painel" hidden role="dialog" aria-modal="true" aria-labelledby="pTitulo"><div id="folha"><button id="pFechar" aria-label="Fechar">×</button><h2 id="pTitulo" tabindex="-1"></h2><div id="pCorpo"></div></div></section>
+
+  <section id="viagem" hidden><p id="vQuando"></p><h2 id="vNome"></h2><p id="vOnde"></p><div id="vBarra"><i></i></div></section>
+
+  <section id="cinema" hidden><video id="video" playsinline webkit-playsinline preload="none"></video><p id="cinLeg"></p><div id="cinMeio"><p id="cinEstado" role="status"></p><button id="verVideo" hidden>Ver o vídeo</button></div><button id="saltar">Saltar a introdução</button></section>
+
+  <section id="capa">
+    <img class="fundo" src="media/capa.jpg" alt="">
+    <img class="escola" src="media/escola.png" alt="Agrupamento de Escolas de São Pedro da Cova">
+    <div class="texto">
+      <h1>Arquivo 1914</h1>
+      <p class="lema">O passado deixou pistas. Entra nele e liga-as antes de abrires o cofre da História.</p>
+      <div id="retoma" hidden></div>
+      <div id="novo">
+        <label for="nome">O teu nome <small>facultativo, fica só neste computador</small></label>
+        <input id="nome" maxlength="28" autocomplete="off">
+        <div class="linha"><button id="comecar" class="forte" disabled>A preparar o arquivo…</button><button id="soVideo">Ver só o vídeo</button></div>
+      </div>
+      <p class="nota">História, 9.º ano, Tema I. Dez missões, sem cronómetro. Melhor com auscultadores.</p>
+      <p class="nota"><a href="versao_0/index.html">versão 0</a> (o jogo anterior, sem 3D)</p>
+      <p class="nota" id="erro3d" hidden>Este navegador não conseguiu abrir o 3D. Experimenta o Chrome ou o Edge atualizados, com a aceleração gráfica ligada.</p>
+    </div>
+  </section>
+</main>
+<script src="js/vendor/three.iife.min.js"></script>
+<script src="js/texturas.js"></script>
+<script src="js/mapa-dados.js"></script>
+<script src="js/pecas.js"></script>
+<script src="js/gente.js"></script>
+<script src="js/conteudos.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/som.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/mundos/arquivo.js"></script>
+<script src="js/mundos/lisboa.js"></script>
+<script src="js/mundos/flandres.js"></script>
+<script src="js/mundos/petrogrado.js"></script>
+<script src="js/jogo.js"></script>
+</body>
+</html>

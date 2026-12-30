@@ -1,5 +1,5 @@
 {
-  "gerado": "2026-12-25T12:45:41+00:00",
+  "gerado": "2026-12-30T15:41:40+00:00",
   "pastas": [
     {
       "pasta": "1as_civilizacoes",
@@ -53,57 +53,37 @@
     },
     {
       "pasta": "Arquivo1914",
+      "titulo": "Arquivo 1914: o cofre da História",
+      "descricao": "Entra na História na primeira pessoa e em 3D: Lisboa em 1890, uma trincheira da Flandres em 1918 e a revolução em Petrogrado. Vê o vídeo de introdução, resolve 10 missões e abre o cofre.",
       "ficheiros": [
-        {
-          "nome": "GUIA.html",
-          "caminho": "Arquivo1914/GUIA.html",
-          "tamanho": 12098
-        },
-        {
-          "nome": "INSTRUCOES.txt",
-          "caminho": "Arquivo1914/INSTRUCOES.txt",
-          "tamanho": 2081
-        },
-        {
-          "nome": "NOTAS-E-TESTES.md",
-          "caminho": "Arquivo1914/NOTAS-E-TESTES.md",
-          "tamanho": 5524
-        },
-        {
-          "nome": "conteudos.js",
-          "caminho": "Arquivo1914/conteudos.js",
-          "tamanho": 21317
-        },
-        {
-          "nome": "estilo.css",
-          "caminho": "Arquivo1914/estilo.css",
-          "tamanho": 9151
-        },
-        {
-          "nome": "fontes.js",
-          "caminho": "Arquivo1914/fontes.js",
-          "tamanho": 4679
-        },
         {
           "nome": "index.html",
           "caminho": "Arquivo1914/index.html",
+          "tamanho": 4282,
+          "principal": true
+        },
+        {
+          "nome": "GUIA.html",
+          "caminho": "Arquivo1914/GUIA.html",
+          "tamanho": 5980
+        },
+        {
+          "nome": "LEIA-ME.txt",
+          "caminho": "Arquivo1914/LEIA-ME.txt",
+          "tamanho": 701
+        },
+        {
+          "nome": "versao_0/index.html",
+          "caminho": "Arquivo1914/versao_0/index.html",
           "tamanho": 5522
-        },
-        {
-          "nome": "jogo.js",
-          "caminho": "Arquivo1914/jogo.js",
-          "tamanho": 23885
-        },
-        {
-          "nome": "som.js",
-          "caminho": "Arquivo1914/som.js",
-          "tamanho": 5750
         }
       ],
       "principal": "Arquivo1914/index.html",
       "paginas": [
         "Arquivo1914/GUIA.html",
-        "Arquivo1914/index.html"
+        "Arquivo1914/index.html",
+        "Arquivo1914/versao_0/GUIA.html",
+        "Arquivo1914/versao_0/index.html"
       ]
     },
     {

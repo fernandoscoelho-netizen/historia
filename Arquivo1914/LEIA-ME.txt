@@ -1,0 +1,16 @@
+ARQUIVO 1914: O COFRE DA HISTÓRIA
+Jogo 3D de História, 9.º ano, Tema I
+
+1. Extrai o ZIP para uma pasta. Não abras o jogo dentro do ZIP.
+2. Faz duplo clique em index.html (Chrome ou Edge atualizados).
+3. Escreve o teu nome, se quiseres, e carrega em «Entrar na História».
+
+Andar: W, A, S, D (Shift corre). Olhar: rato ou setas. Usar: E ou clique.
+Baixar: C. Pista: H. Caderno: B. Objetos deste lugar: O. Som: M. Menu: P.
+No telemóvel: polegar esquerdo anda, direito olha, toque usa.
+
+Se estiver lento: Menu, Qualidade da imagem, Leve.
+Mantém juntas as pastas css, js e media. Não é preciso Internet.
+
+Professores: abrir GUIA.html.
+Textos do jogo: js/conteudos.js (basta um editor de texto).
